@@ -67,7 +67,7 @@ Total setup: ~30 minutes. No coding skills required to deploy.
 
 ```bash
 # 1. Clone this repo
-git clone {{REPO_URL}}
+git clone https://github.com/mahesharyan/ai-sales-call-playbook.git
 cd ai-sales-call-playbook
 
 # 2. Install dependencies (Python 3 + ffmpeg + whisper)
@@ -106,7 +106,7 @@ Follow [`05-deploy/for-1-team.md`](./05-deploy/for-1-team.md). 2 hours of work. 
 ### Path 2 — Done-for-you (you're a founder, not a builder)
 I set it up for your team. Live in 7 days. Ongoing monitoring + improvements.
 
-→ **WhatsApp me:** [wa.me/{{WHATSAPP}}](https://wa.me/{{WHATSAPP}})
+→ **WhatsApp me:** [wa.me/917905646231](https://wa.me/917905646231)
 → Or DM `INFO` on Instagram: [@aryanmaheshwari.ai](https://instagram.com/aryanmaheshwari.ai)
 
 I do this for 3 founders right now at ₹15-25K/month. Cheaper than your team's lost commissions.
@@ -136,6 +136,6 @@ I'd appreciate a star ⭐ if it helps you close more deals.
 
 - IG: [@aryanmaheshwari.ai](https://instagram.com/aryanmaheshwari.ai)
 - Web: [aryanmaheshwari.com](https://aryanmaheshwari.com)
-- WhatsApp: [wa.me/{{WHATSAPP}}](https://wa.me/{{WHATSAPP}})
+- WhatsApp: [wa.me/917905646231](https://wa.me/917905646231)
 
 Last updated: 2026-05-29 · v1.0

@@ -23,7 +23,7 @@ Follow [Gemini setup](../01-stack/gemini-setup.md). Free tier covers 10-15 reps 
 
 ### D. Clone this repo (1 min)
 ```bash
-git clone {{REPO_URL}}
+git clone https://github.com/mahesharyan/ai-sales-call-playbook.git
 cd ai-sales-call-playbook
 chmod +x 02-pipeline/transcribe.sh
 ```
@@ -126,4 +126,4 @@ You'll outgrow it when:
 
 When you hit any of these → check [`for-multiple-teams.md`](./for-multiple-teams.md) for the upgrade paths.
 
-Or — message me. I do done-for-you setups at this stage. **WhatsApp: [wa.me/{{WHATSAPP}}](https://wa.me/{{WHATSAPP}})**
+Or — message me. I do done-for-you setups at this stage. **WhatsApp: [wa.me/917905646231](https://wa.me/917905646231)**

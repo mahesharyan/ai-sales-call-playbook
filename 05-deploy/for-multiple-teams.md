@@ -84,7 +84,7 @@ Pricing:
 
 **Total per month at 50 reps: ~₹37,500** (including cloud costs and my time). That's ~₹750 per rep/month. Gong is ₹16,500 per rep/month.
 
-→ **WhatsApp me:** [wa.me/{{WHATSAPP}}](https://wa.me/{{WHATSAPP}})
+→ **WhatsApp me:** [wa.me/917905646231](https://wa.me/917905646231)
 → Or DM `SCALE` on Instagram: [@aryanmaheshwari.ai](https://instagram.com/aryanmaheshwari.ai)
 
 I work with 3 founders right now at this tier. Spots are limited because I do real work — not white-label SaaS.
@@ -113,4 +113,4 @@ That's the playbook. Free for everyone, scalable for the few who outgrow it. For
 
 **— Aryan**
 
-[wa.me/{{WHATSAPP}}](https://wa.me/{{WHATSAPP}}) · [@aryanmaheshwari.ai](https://instagram.com/aryanmaheshwari.ai) · [aryanmaheshwari.com](https://aryanmaheshwari.com)
+[wa.me/917905646231](https://wa.me/917905646231) · [@aryanmaheshwari.ai](https://instagram.com/aryanmaheshwari.ai) · [aryanmaheshwari.com](https://aryanmaheshwari.com)
