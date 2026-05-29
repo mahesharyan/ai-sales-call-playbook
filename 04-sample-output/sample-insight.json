@@ -1,0 +1,33 @@
+{
+  "customer_name": null,
+  "rep_name": "Rohit",
+  "call_outcome": "needs_followup",
+  "intent": "warm",
+  "objections": [
+    {
+      "objection": "Price too high vs Cult Fit (₹3K/mo)",
+      "rep_handled": "partial"
+    },
+    {
+      "objection": "Cannot afford ₹40K upfront",
+      "rep_handled": "yes"
+    }
+  ],
+  "promises_made_by_rep": [
+    "Free trial day pass via WhatsApp",
+    "Thursday-night reminder for Friday visit",
+    "₹3,000 founder discount if membership taken (final price ₹37,000)"
+  ],
+  "next_action": {
+    "action": "Send WhatsApp trial pass + Friday 6 PM visit confirmation; Thursday reminder",
+    "due": "2026-05-30"
+  },
+  "rep_quality_signals": {
+    "asked_discovery_questions": true,
+    "handled_objections_well": true,
+    "asked_for_close": true,
+    "followed_up_within_call": true
+  },
+  "deal_value_estimate_inr": 37000,
+  "summary_one_line": "Warm lead for Indiranagar premium annual membership; needs Friday 6 PM trial visit; ₹37K discounted offer on table."
+}

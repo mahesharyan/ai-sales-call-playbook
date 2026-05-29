@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Whisper / pipeline outputs
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.opus
+*.flac
+sales-recordings/
+sales-test/
+
+# Per-call generated files (kept by user, not in repo)
+*.json
+*.txt
+!04-sample-output/sample-transcript.txt
+!04-sample-output/sample-insight.json
+
+# Reports
+daily-report.md
+daily-report.pdf
+!04-sample-output/sample-daily-report.md
+
+# Secrets
+.env
+gemini-key.txt
+credentials.json
